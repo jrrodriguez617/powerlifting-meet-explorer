@@ -1,5 +1,8 @@
 # Powerlifting Meet Explorer
 
+**[Open the live dashboard →](https://jrrodriguez617.github.io/projects/meet-explorer/)** (1,068,217 results from
+the OpenIPF release, meets through Oct 13, 2026)
+
 An interactive dashboard of full-power meet results from [OpenPowerlifting](https://www.openpowerlifting.org)
 (the full dataset or the IPF-only OpenIPF release). **Python** (pandas) cleans the bulk CSV of 1.5 to 4 million
 rows down to a few small JSON files, and a static **D3** page charts them:
