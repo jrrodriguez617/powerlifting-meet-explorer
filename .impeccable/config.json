@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "narrow\",\"arial narrow\",sans-serif",
+        "createdAt": "2026-12-06T20:03:58.222Z",
+        "reason": "agent decided: DESIGN.md typography declares 'Archivo Narrow, Arial Narrow, sans-serif'; the hook misparses the quoted CSS fallback stack"
+      }
+    ]
+  }
+}

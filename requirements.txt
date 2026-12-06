@@ -1,0 +1,4 @@
+pandas>=1.5
+numpy>=1.23
+certifi  # root certificates for the download on macOS Python builds that lack them
+pytest>=7

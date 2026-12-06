@@ -1,0 +1,781 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T20:03:05+00:00",
+  "title": "Design System: Powerlifting Meet Explorer",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#fbfbf9",
+        "cssVar": "--page",
+        "theme": "light",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252524",
+          "#424240",
+          "#616160",
+          "#828281",
+          "#a5a5a3",
+          "#c9c9c7",
+          "#eeeeec"
+        ]
+      },
+      "paper-raised": {
+        "role": "neutral",
+        "displayName": "Raised Paper",
+        "canonical": "#ffffff",
+        "cssVar": "--raised",
+        "theme": "light",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Ink",
+        "canonical": "#141414",
+        "cssVar": "--ink",
+        "theme": "light",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Secondary Ink",
+        "canonical": "#5a5a55",
+        "cssVar": "--text-secondary",
+        "theme": "light",
+        "tonalRamp": [
+          "#0b0b08",
+          "#252521",
+          "#42423e",
+          "#62625c",
+          "#83837d",
+          "#a5a5a0",
+          "#c9c9c4",
+          "#efefe9"
+        ]
+      },
+      "placeholder-grey": {
+        "role": "neutral",
+        "displayName": "Placeholder Grey",
+        "canonical": "#6e6e68",
+        "cssVar": "--placeholder",
+        "theme": "light",
+        "tonalRamp": [
+          "#0c0b07",
+          "#252520",
+          "#42423d",
+          "#62625c",
+          "#83837d",
+          "#a5a59f",
+          "#cacac3",
+          "#efefe8"
+        ]
+      },
+      "rule-grey": {
+        "role": "neutral",
+        "displayName": "Rule Grey",
+        "canonical": "#d6d6d0",
+        "cssVar": "--rule",
+        "theme": "light",
+        "tonalRamp": [
+          "#0b0b08",
+          "#252521",
+          "#42423d",
+          "#62625c",
+          "#83837d",
+          "#a5a5a0",
+          "#c9c9c4",
+          "#efefe9"
+        ]
+      },
+      "grid-grey": {
+        "role": "neutral",
+        "displayName": "Grid Grey",
+        "canonical": "#e6e6e1",
+        "cssVar": "--grid",
+        "theme": "light",
+        "tonalRamp": [
+          "#0b0b08",
+          "#252522",
+          "#42423e",
+          "#61615d",
+          "#83837e",
+          "#a5a5a1",
+          "#c9c9c5",
+          "#efefea"
+        ]
+      },
+      "axis-grey": {
+        "role": "neutral",
+        "displayName": "Axis Grey",
+        "canonical": "#a9a9a2",
+        "cssVar": "--axis",
+        "theme": "light",
+        "tonalRamp": [
+          "#0c0b07",
+          "#252520",
+          "#42423c",
+          "#62625b",
+          "#83837c",
+          "#a5a59f",
+          "#cacac2",
+          "#efefe8"
+        ]
+      },
+      "wash": {
+        "role": "neutral",
+        "displayName": "Wash",
+        "canonical": "#f0f0eb",
+        "cssVar": "--wash",
+        "theme": "light",
+        "tonalRamp": [
+          "#0b0b08",
+          "#252522",
+          "#42423e",
+          "#61615d",
+          "#83837e",
+          "#a5a5a1",
+          "#c9c9c5",
+          "#efefea"
+        ]
+      },
+      "series-m-ink-blue": {
+        "role": "secondary",
+        "displayName": "Series M Ink Blue",
+        "canonical": "#1f5fbf",
+        "cssVar": "--series-M",
+        "theme": "light",
+        "tonalRamp": [
+          "#000925",
+          "#042251",
+          "#153f80",
+          "#295eb1",
+          "#4180e2",
+          "#6ea5fc",
+          "#9bcbff",
+          "#cbf1ff"
+        ]
+      },
+      "series-f-ochre": {
+        "role": "secondary",
+        "displayName": "Series F Ochre",
+        "canonical": "#b8650a",
+        "cssVar": "--series-F",
+        "theme": "light",
+        "tonalRamp": [
+          "#1a0400",
+          "#3f1800",
+          "#673100",
+          "#924d00",
+          "#bd6a17",
+          "#dc9256",
+          "#f9ba89",
+          "#ffe3bd"
+        ]
+      },
+      "miss-red": {
+        "role": "tertiary",
+        "displayName": "Miss Red",
+        "canonical": "#c8281e",
+        "cssVar": "--miss",
+        "theme": "light",
+        "tonalRamp": [
+          "#220000",
+          "#4e0000",
+          "#7d100b",
+          "#ad281e",
+          "#df4335",
+          "#fd7665",
+          "#ffa594",
+          "#ffd4c5"
+        ]
+      },
+      "miss-wash": {
+        "role": "tertiary",
+        "displayName": "Miss Wash",
+        "canonical": "#f6dcd9",
+        "cssVar": "--miss-wash",
+        "theme": "light",
+        "tonalRamp": [
+          "#100909",
+          "#2d2221",
+          "#4d3e3c",
+          "#6f5c5a",
+          "#937c79",
+          "#b49f9d",
+          "#d6c4c2",
+          "#f9ebe9"
+        ]
+      },
+      "highlighter": {
+        "role": "tertiary",
+        "displayName": "Highlighter",
+        "canonical": "#fff1a8",
+        "cssVar": "--mark",
+        "theme": "light",
+        "tonalRamp": [
+          "#0f0b00",
+          "#2c2502",
+          "#4b4211",
+          "#6d6225",
+          "#90833d",
+          "#b1a66b",
+          "#d4ca99",
+          "#f7f0c9"
+        ]
+      },
+      "notice-cream": {
+        "role": "neutral",
+        "displayName": "Notice Cream",
+        "canonical": "#fff6d6",
+        "cssVar": "--banner-bg",
+        "theme": "light",
+        "tonalRamp": [
+          "#0d0b04",
+          "#292518",
+          "#47422f",
+          "#686149",
+          "#8a8266",
+          "#aca58c",
+          "#cfc9b4",
+          "#f3efde"
+        ]
+      },
+      "carbon-paper": {
+        "role": "neutral",
+        "displayName": "Carbon Paper",
+        "canonical": "#121211",
+        "cssVar": "--page",
+        "theme": "dark",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252524",
+          "#424241",
+          "#616160",
+          "#828281",
+          "#a5a5a4",
+          "#c9c9c8",
+          "#eeeeed"
+        ],
+        "lightCounterpart": "paper"
+      },
+      "carbon-raised": {
+        "role": "neutral",
+        "displayName": "Carbon Raised Paper",
+        "canonical": "#1b1b19",
+        "cssVar": "--raised",
+        "theme": "dark",
+        "tonalRamp": [
+          "#0b0b09",
+          "#252523",
+          "#424240",
+          "#61615f",
+          "#828280",
+          "#a5a5a2",
+          "#c9c9c6",
+          "#efefec"
+        ],
+        "lightCounterpart": "paper-raised"
+      },
+      "carbon-ink": {
+        "role": "primary",
+        "displayName": "Carbon Ink",
+        "canonical": "#ecebe6",
+        "cssVar": "--ink",
+        "theme": "dark",
+        "tonalRamp": [
+          "#0c0b08",
+          "#262521",
+          "#43423e",
+          "#62615d",
+          "#83827e",
+          "#a6a5a0",
+          "#cac9c4",
+          "#f0eee9"
+        ],
+        "lightCounterpart": "ink"
+      },
+      "carbon-ink-secondary": {
+        "role": "neutral",
+        "displayName": "Carbon Secondary Ink",
+        "canonical": "#a3a29b",
+        "cssVar": "--text-secondary",
+        "theme": "dark",
+        "tonalRamp": [
+          "#0b0b09",
+          "#262522",
+          "#43423e",
+          "#62615c",
+          "#83837c",
+          "#a6a59f",
+          "#cac9c4",
+          "#efefea"
+        ],
+        "lightCounterpart": "ink-secondary"
+      },
+      "carbon-placeholder": {
+        "role": "neutral",
+        "displayName": "Carbon Placeholder Grey",
+        "canonical": "#8c8b84",
+        "cssVar": "--placeholder",
+        "theme": "dark",
+        "tonalRamp": [
+          "#0b0b09",
+          "#262522",
+          "#43423e",
+          "#62615c",
+          "#84837c",
+          "#a6a59f",
+          "#cac9c4",
+          "#efefea"
+        ],
+        "lightCounterpart": "placeholder-grey"
+      },
+      "carbon-rule": {
+        "role": "neutral",
+        "displayName": "Carbon Rule Grey",
+        "canonical": "#35352f",
+        "cssVar": "--rule",
+        "theme": "dark",
+        "tonalRamp": [
+          "#0b0b09",
+          "#252522",
+          "#42423e",
+          "#62625c",
+          "#83837c",
+          "#a5a59f",
+          "#c9c9c4",
+          "#efefea"
+        ],
+        "lightCounterpart": "rule-grey"
+      },
+      "carbon-grid": {
+        "role": "neutral",
+        "displayName": "Carbon Grid Grey",
+        "canonical": "#262623",
+        "cssVar": "--grid",
+        "theme": "dark",
+        "tonalRamp": [
+          "#0b0b09",
+          "#252522",
+          "#42423f",
+          "#61615e",
+          "#82827f",
+          "#a5a5a1",
+          "#c9c9c5",
+          "#efefeb"
+        ],
+        "lightCounterpart": "grid-grey"
+      },
+      "carbon-axis": {
+        "role": "neutral",
+        "displayName": "Carbon Axis Grey",
+        "canonical": "#5b5b55",
+        "cssVar": "--axis",
+        "theme": "dark",
+        "tonalRamp": [
+          "#0c0b07",
+          "#252520",
+          "#42423d",
+          "#62625c",
+          "#83837c",
+          "#a5a59f",
+          "#cacac3",
+          "#efefe8"
+        ],
+        "lightCounterpart": "axis-grey"
+      },
+      "carbon-wash": {
+        "role": "neutral",
+        "displayName": "Carbon Wash",
+        "canonical": "#1f1f1c",
+        "cssVar": "--wash",
+        "theme": "dark",
+        "tonalRamp": [
+          "#0b0b09",
+          "#252522",
+          "#42423f",
+          "#61615e",
+          "#82837f",
+          "#a5a5a1",
+          "#c9c9c5",
+          "#efefea"
+        ],
+        "lightCounterpart": "wash"
+      },
+      "carbon-series-m": {
+        "role": "secondary",
+        "displayName": "Carbon Series M Ink Blue",
+        "canonical": "#6f9df2",
+        "cssVar": "--series-M",
+        "theme": "dark",
+        "tonalRamp": [
+          "#020920",
+          "#0f2349",
+          "#244075",
+          "#3b5fa3",
+          "#5480d2",
+          "#7da5ed",
+          "#a7caff",
+          "#d4f0ff"
+        ],
+        "lightCounterpart": "series-m-ink-blue"
+      },
+      "carbon-series-f": {
+        "role": "secondary",
+        "displayName": "Carbon Series F Ochre",
+        "canonical": "#e3a04a",
+        "cssVar": "--series-F",
+        "theme": "dark",
+        "tonalRamp": [
+          "#170600",
+          "#3a1d00",
+          "#603700",
+          "#895400",
+          "#b2730e",
+          "#d19853",
+          "#efbf87",
+          "#ffe7bc"
+        ],
+        "lightCounterpart": "series-f-ochre"
+      },
+      "carbon-miss-red": {
+        "role": "tertiary",
+        "displayName": "Carbon Miss Red",
+        "canonical": "#ff6b5e",
+        "cssVar": "--miss",
+        "theme": "dark",
+        "tonalRamp": [
+          "#210000",
+          "#4c0304",
+          "#791814",
+          "#a92f29",
+          "#da4a40",
+          "#f77a6d",
+          "#ffa79a",
+          "#ffd6ca"
+        ],
+        "lightCounterpart": "miss-red"
+      },
+      "carbon-miss-wash": {
+        "role": "tertiary",
+        "displayName": "Carbon Miss Wash",
+        "canonical": "#3b1d1a",
+        "cssVar": "--miss-wash",
+        "theme": "dark",
+        "tonalRamp": [
+          "#120807",
+          "#31201e",
+          "#533b38",
+          "#775855",
+          "#9d7873",
+          "#bd9c98",
+          "#dec1be",
+          "#ffe8e5"
+        ],
+        "lightCounterpart": "miss-wash"
+      },
+      "carbon-highlighter": {
+        "role": "tertiary",
+        "displayName": "Carbon Highlighter",
+        "canonical": "#4a4220",
+        "cssVar": "--mark",
+        "theme": "dark",
+        "tonalRamp": [
+          "#0e0b03",
+          "#292514",
+          "#48422b",
+          "#696144",
+          "#8b835f",
+          "#ada686",
+          "#d0caaf",
+          "#f4efda"
+        ],
+        "lightCounterpart": "highlighter"
+      },
+      "carbon-notice": {
+        "role": "neutral",
+        "displayName": "Carbon Notice Cream",
+        "canonical": "#2b2610",
+        "cssVar": "--banner-bg",
+        "theme": "dark",
+        "tonalRamp": [
+          "#0d0b05",
+          "#28251a",
+          "#464232",
+          "#66624d",
+          "#88836a",
+          "#aaa58f",
+          "#cecab7",
+          "#f2efe0"
+        ],
+        "lightCounterpart": "notice-cream"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page title in the sheet header only; uppercase; 28px under 520px."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Headline cells and calculator results; 24px KPIs under 520px."
+      },
+      "headline": {
+        "displayName": "Section Head",
+        "purpose": "Uppercase tracked section heads on a 2px ink rule; body-sized, ranked by weight and case."
+      },
+      "title": {
+        "displayName": "Sub-head",
+        "purpose": "Lift names and list heads on a 1px ink rule."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, table cells, segment labels; descriptions 14px capped at 75ch."
+      },
+      "body-small": {
+        "displayName": "Note",
+        "purpose": "Notes under figures, meet sub-lines, attempt key."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field, KPI, tile and column labels; tooltip titles; the selection caption at 700."
+      },
+      "chart": {
+        "displayName": "Chart Text",
+        "purpose": "Axis ticks and titles, muted annotations."
+      }
+    },
+    "shadows": [
+      {
+        "name": "mark-knockout",
+        "value": "0 0 0 2px var(--page)",
+        "purpose": "Paper-coloured ring around ranked-list dots so they cut the rule behind; not elevation. The system otherwise has no shadows."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Segment hover fill (160ms) and the highlighter swipe."
+      },
+      {
+        "name": "segment-hover",
+        "value": "160ms",
+        "purpose": "Background change on segmented buttons."
+      },
+      {
+        "name": "mark-in",
+        "value": "700ms",
+        "purpose": "Highlighter swipe under calculator figures when a result is set; static under prefers-reduced-motion."
+      },
+      {
+        "name": "dim",
+        "value": "120ms",
+        "purpose": "Opacity change on chart containers and ranked-list rows."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "lead-collapse",
+        "value": "980px"
+      },
+      {
+        "name": "header-stack",
+        "value": "900px"
+      },
+      {
+        "name": "filters-static",
+        "value": "820px"
+      },
+      {
+        "name": "table-compact",
+        "value": "640px"
+      },
+      {
+        "name": "phone",
+        "value": "520px"
+      }
+    ],
+    "frames": [
+      {
+        "name": "frame",
+        "value": "2px solid var(--border)",
+        "purpose": "Header, filter strip, calculator panel, banner, empty state, section-head rule, footer rule."
+      },
+      {
+        "name": "sub-rule",
+        "value": "1px solid var(--ink)",
+        "purpose": "Sub-heads, table heads, reference list head, segmented group, podium rule."
+      },
+      {
+        "name": "row-rule",
+        "value": "1px solid var(--rule)",
+        "purpose": "Rows in tables, lists, tiles, KPI cells."
+      },
+      {
+        "name": "tooltip-frame",
+        "value": "1.5px solid var(--border)",
+        "purpose": "Tooltip slip."
+      },
+      {
+        "name": "focus",
+        "value": "2px solid var(--ink), offset 2px",
+        "purpose": "Keyboard focus everywhere except calculator inputs, which fill with highlighter."
+      }
+    ],
+    "charts": {
+      "gridline": "dotted 1 3, rule grey",
+      "baseline": "1.5px ink x-axis domain",
+      "areaMarks": "inkFill(series, 0.28) outlined 1px series; attempts t 0.4; histogram bins below the reader at t 0.62",
+      "boxMedian": "2.5px ink",
+      "annotationHalo": "4px page stroke, paint-order stroke",
+      "disclosure": "CSS chevron, -45deg closed to 45deg open, 200ms"
+    }
+  },
+  "components": [
+    {
+      "name": "Segmented Filter",
+      "kind": "button",
+      "refersTo": "segmented-button",
+      "description": "Filter and toggle group: ruled square cells in a 1px ink frame; pressed cell is solid ink.",
+      "html": "<div class=\"ds-root\"><div class=\"ds-seg\" role=\"group\" aria-label=\"Sex\"><button type=\"button\" aria-pressed=\"true\">Men</button><button type=\"button\" aria-pressed=\"false\">Women</button></div></div>",
+      "css": ".ds-root{font-family:\"Archivo Narrow\", \"Arial Narrow\", sans-serif;font-variant-numeric:tabular-nums;color:var(--ink,#141414);background:var(--page,#fbfbf9);padding:16px}.ds-seg{display:inline-flex;border:1px solid var(--ink,#141414)}.ds-seg button{font:inherit;font-size:15px;font-weight:500;color:var(--ink,#141414);background:transparent;border:0;border-left:1px solid var(--ink,#141414);border-radius:0;padding:5px 13px;cursor:pointer;transition:background-color 160ms cubic-bezier(0.16,1,0.3,1)}.ds-seg button:first-child{border-left:0}.ds-seg button:hover{background:var(--wash,#f0f0eb)}.ds-seg button[aria-pressed=\"true\"]{background:var(--ink,#141414);color:var(--page,#fbfbf9);font-weight:700}.ds-seg button:focus-visible{outline:2px solid var(--ink,#141414);outline-offset:2px;position:relative;z-index:1}"
+    },
+    {
+      "name": "Sheet Header",
+      "kind": "card",
+      "refersTo": "sheet-header",
+      "description": "Framed results header: title cell plus headline-number cells under the ink selection caption.",
+      "html": "<div class=\"ds-root\"><header class=\"ds-head\"><div class=\"ds-title\"><h1>Powerlifting Meet Explorer</h1><p>Full-power meet results from OpenPowerlifting.</p></div><section class=\"ds-kpis-wrap\"><p class=\"ds-caption\">This selection: Men, Raw</p><div class=\"ds-kpis\"><div class=\"ds-kpi\"><div class=\"ds-label\">Lifters</div><div class=\"ds-fig\">412,880</div></div><div class=\"ds-kpi\"><div class=\"ds-label\">Meets</div><div class=\"ds-fig\">31,204</div></div><div class=\"ds-kpi\"><div class=\"ds-label\">Countries</div><div class=\"ds-fig\">118</div></div></div></section></header></div>",
+      "css": ".ds-root{font-family:\"Archivo Narrow\", \"Arial Narrow\", sans-serif;font-variant-numeric:tabular-nums;color:var(--ink,#141414);background:var(--page,#fbfbf9);padding:16px}.ds-head{display:grid;grid-template-columns:minmax(200px,1fr) minmax(0,1.6fr);border:2px solid var(--ink,#141414);background:var(--raised,#fff)}.ds-title{padding:20px 22px;align-self:center}.ds-title h1{font-size:34px;font-weight:700;line-height:1;margin:0;letter-spacing:0.01em;text-transform:uppercase}.ds-title p{margin:8px 0 0;color:var(--text-secondary,#5a5a55)}.ds-kpis-wrap{border-left:2px solid var(--ink,#141414)}.ds-caption{margin:0;padding:6px 16px;font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;background:var(--ink,#141414);color:var(--page,#fbfbf9)}.ds-kpis{display:grid;grid-template-columns:repeat(3,1fr)}.ds-kpi{padding:12px 16px 14px;border-left:1px solid var(--rule,#d6d6d0)}.ds-kpi:first-child{border-left:0}.ds-label{font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-secondary,#5a5a55)}.ds-fig{font-size:28px;font-weight:700;line-height:1.15}"
+    },
+    {
+      "name": "Calculator Input",
+      "kind": "input",
+      "refersTo": "calculator-input",
+      "description": "Form blank: 22px bold figure on a 2px ink underline; focus fills with highlighter.",
+      "html": "<div class=\"ds-root\"><label class=\"ds-field\">Bodyweight<input type=\"number\" placeholder=\"83\"></label></div>",
+      "css": ".ds-root{font-family:\"Archivo Narrow\", \"Arial Narrow\", sans-serif;font-variant-numeric:tabular-nums;color:var(--ink,#141414);background:var(--page,#fbfbf9);padding:16px}.ds-field{display:flex;flex-direction:column;gap:3px;font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-secondary,#5a5a55);max-width:160px}.ds-field input{font:inherit;font-size:22px;font-weight:700;letter-spacing:0;text-transform:none;color:var(--ink,#141414);background:var(--page,#fbfbf9);border:0;border-bottom:2px solid var(--ink,#141414);border-radius:0;padding:4px 2px}.ds-field input::placeholder{color:var(--placeholder,#6e6e68);font-weight:500}.ds-field input:focus{outline:none;background:var(--mark,#fff1a8)}"
+    },
+    {
+      "name": "Calculator Result Row",
+      "kind": "custom",
+      "refersTo": "calculator-panel",
+      "description": "Result line: label left, figure right with a highlighter swipe once the lifter's result is set.",
+      "html": "<div class=\"ds-root\"><div class=\"ds-tiles\"><div class=\"ds-tile\"><div class=\"ds-label\">DOTS</div><div class=\"ds-val\">412.6</div><div class=\"ds-note\">Better than most raw lifters</div></div><div class=\"ds-tile\"><div class=\"ds-label\">Percentile</div><div class=\"ds-val\">78th</div></div></div></div>",
+      "css": ".ds-root{font-family:\"Archivo Narrow\", \"Arial Narrow\", sans-serif;font-variant-numeric:tabular-nums;color:var(--ink,#141414);background:var(--page,#fbfbf9);padding:16px}.ds-tiles{border-top:2px solid var(--ink,#141414);max-width:340px}.ds-tile{display:grid;grid-template-columns:1fr auto;align-items:baseline;column-gap:12px;padding:10px 0;border-bottom:1px solid var(--rule,#d6d6d0)}.ds-tile:last-child{border-bottom:0}.ds-label{font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-secondary,#5a5a55)}.ds-val{font-size:28px;font-weight:700;line-height:1.1;text-align:right;background:linear-gradient(var(--mark,#fff1a8),var(--mark,#fff1a8)) no-repeat right bottom/100% 40%}.ds-note{grid-column:1/-1;font-size:13px;color:var(--text-secondary,#5a5a55)}"
+    },
+    {
+      "name": "Ruled Placings Table",
+      "kind": "custom",
+      "refersTo": "table-header",
+      "description": "Leaderboard: sticky label-type head on a 1px ink rule, grey row rules, ranked column washed, hover row highlighted, ink podium rule under row three.",
+      "html": "<div class=\"ds-root\"><table class=\"ds-table\"><thead><tr><th class=\"r\">#</th><th>Lifter</th><th class=\"r\">Total</th><th class=\"r ranked\">DOTS</th></tr></thead><tbody><tr><td class=\"r b\">1</td><td class=\"b\">A. Lifter</td><td class=\"r\">1,002.5</td><td class=\"r ranked\">642.1</td></tr><tr><td class=\"r b\">2</td><td class=\"b\">B. Lifter</td><td class=\"r\">980.0</td><td class=\"r ranked\">630.4</td></tr><tr><td class=\"r b\">3</td><td class=\"b\">C. Lifter</td><td class=\"r\">955.0</td><td class=\"r ranked\">621.9</td></tr><tr><td class=\"r b\">4</td><td class=\"b\">D. Lifter</td><td class=\"r\">940.0</td><td class=\"r ranked\">611.0</td></tr></tbody></table></div>",
+      "css": ".ds-root{font-family:\"Archivo Narrow\", \"Arial Narrow\", sans-serif;font-variant-numeric:tabular-nums;color:var(--ink,#141414);background:var(--page,#fbfbf9);padding:16px}.ds-table{border-collapse:collapse;width:100%;font-size:15px}.ds-table th{background:var(--page,#fbfbf9);color:var(--text-secondary,#5a5a55);font-weight:600;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;border-bottom:1px solid var(--ink,#141414);padding:8px 7px 6px;text-align:left}.ds-table td{padding:8px 7px;border-bottom:1px solid var(--rule,#d6d6d0)}.ds-table .r{text-align:right}.ds-table .b{font-weight:700}.ds-table th.ranked{color:var(--ink,#141414)}.ds-table td.ranked{background:var(--wash,#f0f0eb);font-weight:700}.ds-table tbody tr:hover td{background:var(--mark,#fff1a8)}.ds-table tbody tr:nth-child(3) td{border-bottom-color:var(--ink,#141414)}"
+    },
+    {
+      "name": "Attempt Row",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Signature: 1st/2nd/3rd attempt rows; made share in the series ink over a miss-wash track, missed share struck through in red.",
+      "html": "<div class=\"ds-root\"><div class=\"ds-panel\"><h3>Squat</h3><div class=\"ds-att\"><span class=\"o\">1st</span><div class=\"bar\"><div class=\"made\" style=\"width:91%\"></div></div><div class=\"nums\"><strong>91%</strong><s>9%</s></div></div><div class=\"ds-att\"><span class=\"o\">2nd</span><div class=\"bar\"><div class=\"made\" style=\"width:79%\"></div></div><div class=\"nums\"><strong>79%</strong><s>21%</s></div></div><div class=\"ds-att\"><span class=\"o\">3rd</span><div class=\"bar\"><div class=\"made\" style=\"width:54%\"></div></div><div class=\"nums\"><strong>54%</strong><s>46%</s></div></div></div></div>",
+      "css": ".ds-root{font-family:\"Archivo Narrow\", \"Arial Narrow\", sans-serif;font-variant-numeric:tabular-nums;color:var(--ink,#141414);background:var(--page,#fbfbf9);padding:16px}.ds-panel{max-width:360px}.ds-panel h3{font-size:13px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;margin:0;border-bottom:1px solid var(--ink,#141414);padding-bottom:5px}.ds-att{display:grid;grid-template-columns:2.4em 1fr auto;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--rule,#d6d6d0)}.ds-att:hover{background:var(--wash,#f0f0eb)}.ds-att .o{font-weight:700}.ds-att .bar{display:flex;height:18px;background:var(--miss-wash,#f6dcd9)}.ds-att .made{height:100%;background:var(--series-M,#1f5fbf)}.ds-att .nums{display:flex;gap:10px;align-items:baseline;min-width:6.5em;justify-content:flex-end}.ds-att strong{font-size:17px;font-weight:700}.ds-att s{color:var(--miss,#c8281e);text-decoration-thickness:2px;font-size:14px}"
+    },
+    {
+      "name": "Sheet Tooltip",
+      "kind": "custom",
+      "refersTo": "tooltip",
+      "description": "A slip of paper: raised paper, 1.5px ink frame, label-type title, series key swatch, bold tabular values.",
+      "html": "<div class=\"ds-root\"><div class=\"ds-tip\"><div class=\"t\">83 kg class</div><div class=\"row\"><span class=\"k\"></span><strong>612.5 kg</strong><span class=\"l\">median total</span></div><div class=\"row\"><strong>14,208</strong><span class=\"l\">lifters</span></div></div></div>",
+      "css": ".ds-root{font-family:\"Archivo Narrow\", \"Arial Narrow\", sans-serif;font-variant-numeric:tabular-nums;color:var(--ink,#141414);background:var(--page,#fbfbf9);padding:16px}.ds-tip{display:inline-block;background:var(--raised,#fff);border:1.5px solid var(--ink,#141414);padding:7px 10px;font-size:14px;min-width:140px}.ds-tip .t{font-size:12px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--text-secondary,#5a5a55);margin-bottom:4px}.ds-tip .row{display:flex;align-items:center;gap:6px;white-space:nowrap}.ds-tip .k{width:12px;height:3px;background:var(--series-M,#1f5fbf)}.ds-tip strong{font-weight:700}.ds-tip .l{color:var(--text-secondary,#5a5a55)}"
+    },
+    {
+      "name": "Weight Class Select",
+      "kind": "input",
+      "refersTo": "select",
+      "description": "Native select under an uppercase label: square, 1px ink, paper ground.",
+      "html": "<div class=\"ds-root\"><label class=\"ds-sel\">Weight class<select><option>All classes</option><option>83 kg</option></select></label></div>",
+      "css": ".ds-root{font-family:\"Archivo Narrow\", \"Arial Narrow\", sans-serif;font-variant-numeric:tabular-nums;color:var(--ink,#141414);background:var(--page,#fbfbf9);padding:16px}.ds-sel{display:inline-flex;flex-direction:column;gap:3px;font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-secondary,#5a5a55)}.ds-sel select{font:inherit;font-size:15px;letter-spacing:0;text-transform:none;color:var(--ink,#141414);background:var(--page,#fbfbf9);border:1px solid var(--ink,#141414);border-radius:0;padding:5px 8px}.ds-sel select:focus-visible{outline:2px solid var(--ink,#141414);outline-offset:2px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Meet Results Sheet",
+    "overview": "The page is the sheet taped to the wall after the last flight: a framed header of headline cells, a ruled placings table, every number set in the same narrow face and judged in ink. Paper ground, ink frames, grey rules between rows. Nothing floats and nothing is softened. Hierarchy comes from frame weight (2px ink around and under the things that matter, 1px grey between rows), from weight and case in the type, and from where a thing sits on the sheet, not from colour, cards or depth.\n\nDensity is that of a scoresheet: tight rows, tabular figures, headings as uppercase tracked labels under a rule. Colour is spent on data only. Men are always ink blue and women always ochre; red belongs to the missed attempt and nothing else; the yellow highlighter marks the reader's own result and the row under their pointer. The dark theme is the carbon copy: an ink ground with paper-coloured type and the same frames and rules, never a different design.",
+    "keyCharacteristics": [
+      "Paper ground, 2px ink frames, 1px grey row rules, no radius, no shadow.",
+      "One typeface (Archivo Narrow, self-hosted) with tabular figures everywhere.",
+      "Section heads are uppercase tracked labels sitting on a 2px ink rule.",
+      "Colour encodes data: series M ink blue, series F ochre, red only for misses.",
+      "Highlighter yellow marks \"you\" and the hovered row.",
+      "Dark mode is a carbon copy of the same sheet."
+    ],
+    "rules": [
+      {
+        "name": "The Red Pen Rule",
+        "body": "Miss red appears only on a missed or failed attempt, and a miss is always struck through, never just coloured. No red for errors, warnings, emphasis or decoration.",
+        "section": "colors"
+      },
+      {
+        "name": "The Same Ink Everywhere Rule",
+        "body": "Series M is ink blue and series F is ochre in every chart, legend, tooltip key and table; a surface never re-maps them. Read series colours from the `--series-M` / `--series-F` custom properties at render time so the carbon copy follows.",
+        "section": "colors"
+      },
+      {
+        "name": "The Highlighter Rule",
+        "body": "The yellow mark means \"this is you\" or \"this is the row you are on\". It never fills a block, a button or a heading.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Figures Rule",
+        "body": "`font-variant-numeric: tabular-nums` is set at the root and repeated on chart text; every column of numbers aligns. Numbers in tables right-align.",
+        "section": "typography"
+      },
+      {
+        "name": "The Rank by Weight and Case Rule",
+        "body": "Section heads are body-sized (15px); they outrank body by weight, uppercase and tracking, and by the ink rule beneath them, not by size.",
+        "section": "typography"
+      },
+      {
+        "name": "The Ink Not Shadow Rule",
+        "body": "If something needs to stand apart, frame it in ink or put it on a heavier rule. Never lift it with a shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** frame primary regions in 2px ink and separate rows with 1px rule grey; head each section with an uppercase tracked 15px label on a 2px ink rule.",
+      "**Do** set every number in Archivo Narrow with tabular figures, right-aligned in columns.",
+      "**Do** keep men in series M ink blue and women in series F ochre in every chart, key and tooltip, read from the custom properties at render time.",
+      "**Do** strike a missed attempt through in miss red; keep that red for misses only.",
+      "**Do** mark the reader's own result and the hovered row with the highlighter, and draw \"you\" in chart space in primary ink.",
+      "**Do** give every theme change its carbon-copy pair: same roles, same frames, values from the carbon set.",
+      "**Do** keep sticky elements opaque on paper so they read as part of the sheet."
+    ],
+    "donts": [
+      "**Don't** round corners on any frame, panel, control, tooltip or bar (0px everywhere; circles are for data marks only).",
+      "**Don't** use drop shadows, glows or blur for depth; use an ink frame or a heavier rule.",
+      "**Don't** use red for errors, warnings, emphasis or decoration.",
+      "**Don't** introduce a second typeface or a system display face.",
+      "**Don't** wrap sections in cards; sections are blocks on the sheet, headed by a rule.",
+      "**Don't** put static or decorative copy in the ink selection caption; it carries the live selection only."
+    ]
+  }
+}

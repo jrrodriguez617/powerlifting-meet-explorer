@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+
+# Raw downloads are large and re-creatable with `make data`
+data/raw/*
+!data/raw/.gitkeep
+*.zip
+openpowerlifting-*/
+openipf-*/
+
+# Local scratch
+_to_delete/
+.impeccable/hook.cache.json

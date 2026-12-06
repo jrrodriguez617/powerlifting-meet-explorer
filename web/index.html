@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Powerlifting Meet Explorer</title>
+  <link rel="preload" href="fonts/archivo-narrow-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="viz-root">
+  <header class="sheet-head">
+    <div class="sheet-title">
+      <h1>Powerlifting Meet Explorer</h1>
+      <p class="subtitle" id="subtitle">Full-power meet results from OpenPowerlifting.</p>
+    </div>
+    <section class="kpis-wrap" aria-label="Headline numbers for the selection">
+      <p class="kpi-caption" id="kpi-caption"></p>
+      <div class="kpis" id="kpis"></div>
+    </section>
+  </header>
+  <div class="banner" id="banner" role="status" hidden></div>
+
+  <nav class="filters" aria-label="Filters">
+    <div class="seg" role="group" aria-label="Sex" data-filter="sex">
+      <button type="button" data-value="M">Men</button>
+      <button type="button" data-value="F">Women</button>
+    </div>
+    <div class="seg" role="group" aria-label="Equipment" data-filter="equipment">
+      <button type="button" data-value="Raw">Raw</button>
+      <button type="button" data-value="Wraps">Wraps</button>
+      <button type="button" data-value="Single-ply">Single-ply</button>
+      <button type="button" data-value="Multi-ply">Multi-ply</button>
+    </div>
+    <div class="seg" role="group" aria-label="Federations" data-filter="scope">
+      <button type="button" data-value="all">All federations</button>
+      <button type="button" data-value="tested">Drug-tested</button>
+    </div>
+  </nav>
+
+  <main id="content">
+    <div class="lead">
+      <section class="block board-block" aria-labelledby="lb-title">
+        <h2 id="lb-title">Leaderboard</h2>
+        <div class="block-sub">
+          <p class="card-sub" id="lb-sub"></p>
+          <label class="select-label">Weight class
+            <select id="lb-class"></select>
+          </label>
+        </div>
+        <div id="leaderboard"></div>
+      </section>
+
+      <section class="block rank-block" aria-labelledby="rank-title">
+        <h2 id="rank-title">Where do you rank?</h2>
+        <p class="card-sub" id="rank-sub"></p>
+        <form id="rank-form" autocomplete="off">
+          <label>Bodyweight
+            <input type="number" name="bodyweight" min="0" step="0.1" inputmode="decimal" placeholder="e.g. 83">
+          </label>
+          <label>Total
+            <input type="number" name="total" min="0" step="0.5" inputmode="decimal" placeholder="e.g. 600">
+          </label>
+          <label>Age <span class="optional">optional</span>
+            <input type="number" name="age" min="10" max="90" step="1" inputmode="numeric" placeholder="e.g. 28">
+          </label>
+          <div class="seg seg-small" role="group" aria-label="Units" data-filter="unit">
+            <button type="button" data-value="kg">kg</button>
+            <button type="button" data-value="lb">lb</button>
+          </div>
+        </form>
+        <div class="tiles" id="tiles" aria-live="polite">
+          <div class="tile"><div class="tile-label">DOTS</div><div class="tile-value" id="t-dots">–</div><div class="tile-note" id="t-dots-note"></div></div>
+          <div class="tile"><div class="tile-label">Percentile</div><div class="tile-value" id="t-pct">–</div><div class="tile-note" id="t-pct-note"></div></div>
+          <div class="tile"><div class="tile-label">Weight class</div><div class="tile-value" id="t-wc">–</div><div class="tile-note" id="t-wc-note"></div></div>
+        </div>
+        <h3 class="ref-title">Reference lines</h3>
+        <div class="ref-lines" id="ref-lines"></div>
+      </section>
+    </div>
+
+    <section class="block" aria-labelledby="dots-title">
+      <h2 id="dots-title">DOTS distribution</h2>
+      <p class="card-sub" id="dots-sub"></p>
+      <div class="chart" id="dots-chart"></div>
+      <details class="table-view"><summary>Show as table</summary><div id="dots-table"></div></details>
+    </section>
+
+    <section class="block" aria-labelledby="wc-title">
+      <h2 id="wc-title">Totals by weight class</h2>
+      <p class="card-sub" id="wc-sub"></p>
+      <div class="chart" id="wc-chart"></div>
+      <details class="table-view"><summary>Show as table</summary><div id="wc-table"></div></details>
+    </section>
+
+    <section class="block" aria-labelledby="att-title">
+      <h2 id="att-title">Attempt success</h2>
+      <p class="card-sub" id="att-sub"></p>
+      <div class="attempt-key" aria-hidden="true"><span><i id="att-key-made"></i>Made</span><span><s>Missed</s></span></div>
+      <div class="attempts" id="attempts"></div>
+      <details class="table-view"><summary>Show as table</summary><div id="att-table"></div></details>
+    </section>
+
+    <section class="block" aria-labelledby="geo-title">
+      <h2 id="geo-title">Countries &amp; federations</h2>
+      <div class="block-sub">
+        <p class="card-sub" id="geo-sub"></p>
+        <div class="seg seg-small" role="group" aria-label="Group by" data-filter="geoDim">
+          <button type="button" data-value="country">Countries</button>
+          <button type="button" data-value="federation">Federations</button>
+        </div>
+      </div>
+      <div class="two-col">
+        <div>
+          <h3 id="geo-most-title">Most lifters</h3>
+          <div id="geo-most"></div>
+        </div>
+        <div>
+          <h3 id="geo-strong-title">Highest median DOTS</h3>
+          <div id="geo-strong"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="pair">
+      <section class="block" aria-labelledby="age-title">
+        <h2 id="age-title">Strength by age</h2>
+        <p class="card-sub" id="age-sub"></p>
+        <div class="chart" id="age-chart"></div>
+        <details class="table-view"><summary>Show as table</summary><div id="age-table"></div></details>
+      </section>
+
+      <section class="block" aria-labelledby="trend-title">
+        <h2 id="trend-title">Lifters per year</h2>
+        <p class="card-sub" id="trend-sub"></p>
+        <div class="legend" id="trend-legend"></div>
+        <div class="chart" id="trend-chart"></div>
+        <details class="table-view"><summary>Show as table</summary><div id="trend-table"></div></details>
+      </section>
+    </div>
+  </main>
+
+  <footer class="page-footer">
+    <h2>Method</h2>
+    <p>Data: <a href="https://www.openpowerlifting.org" target="_blank" rel="noopener">OpenPowerlifting</a>.
+      DOTS uses OpenPowerlifting's coefficients. Weight classes are IPF classes assigned from recorded bodyweight,
+      so results from every federation line up. Distributions, rankings and age curves use each lifter's best
+      result; attempt rates use every entry with attempts recorded. "Drug-tested" follows OpenPowerlifting's
+      <code>Tested</code> flag. Lifters are matched by name.</p>
+    <details>
+      <summary>Which rows are included</summary>
+      <ol id="funnel"></ol>
+    </details>
+  </footer>
+
+  <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
