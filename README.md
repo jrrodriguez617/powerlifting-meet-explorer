@@ -3,6 +3,13 @@
 **[Open the live dashboard →](https://jrrodriguez617.github.io/projects/meet-explorer/)** (1,068,217 results from
 the OpenIPF release, meets through Oct 13, 2026)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/dashboard-dark.png">
+  <img src="docs/dashboard-light.png" alt="Powerlifting Meet Explorer: headline numbers, filters, the top of the raw men's leaderboard, and the rank calculator showing 405.1 DOTS, top 20%, for a sample 83 kg lifter with a 600 kg total" width="100%">
+</picture>
+
+<sub>Screenshot with a sample lifter (83 kg bodyweight, 600 kg total) entered in the calculator.</sub>
+
 An interactive dashboard of full-power meet results from [OpenPowerlifting](https://www.openpowerlifting.org)
 (the full dataset or the IPF-only OpenIPF release). **Python** (pandas) cleans the bulk CSV of 1.5 to 4 million
 rows down to a few small JSON files, and a static **D3** page charts them:
